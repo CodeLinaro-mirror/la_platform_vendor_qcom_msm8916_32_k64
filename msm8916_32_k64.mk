@@ -16,3 +16,10 @@ PRODUCT_COPY_FILES += \
     device/qcom/msm8916_32/audio_effects.conf:system/vendor/etc/audio_effects.conf \
     device/qcom/msm8916/mixer_paths.xml:system/etc/mixer_paths.xml
 PRODUCT_COPY_FILES += \
+    device/qcom/msm8916/WCNSS_qcom_cfg.ini:system/etc/wifi/WCNSS_qcom_cfg.ini \
+    device/qcom/msm8916/WCNSS_qcom_wlan_nv.bin:persist/WCNSS_qcom_wlan_nv.bin
+
+PRODUCT_PACKAGES += \
+    wpa_supplicant_overlay.conf \
+    p2p_supplicant_overlay.conf
+
