@@ -54,6 +54,8 @@ media.stagefright.enable-fma2dp=true
 media.stagefright.enable-scan=true
 mmp.enable.3g2=true
 media.aac_51_output_enabled=true
+#codecs:(PARSER_)AAC AC3 ASF AVI DTS FLAC 3G2 MP2TS QCP DIVX DIVXHD
+mm.enable.qcom_parser=3314291
 
 #
 # system props for the data modules
