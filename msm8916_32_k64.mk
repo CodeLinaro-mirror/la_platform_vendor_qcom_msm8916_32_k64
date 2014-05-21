@@ -27,3 +27,5 @@ PRODUCT_PACKAGES += \
     p2p_supplicant_overlay.conf
 
 PRODUCT_PACKAGES += wcnss_service
+
+TARGET_USES_QCA_NFC := true
