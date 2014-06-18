@@ -107,3 +107,5 @@ voice.playback.conc.disabled=true
 voice.record.conc.disabled=true
 voice.voip.conc.disabled=true
 
+#enable dsp gapless mode by default
+audio.offload.gapless.enabled=true
